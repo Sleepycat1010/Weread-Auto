@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T16:00:01.967Z",
+  "updatedAt": "2026-11-29T04:00:03.032Z",
   "currentBook": {
-    "title": "彼得林奇点评版《股票作手回忆录》",
-    "bookId": "33091531",
-    "selectedAt": "2026-11-25T07:35:46.279Z",
-    "source": "shelf-auto-select"
+    "title": "经典国学合集（套装共18册）",
+    "bookId": "6403245071a0f6cd640b8fc",
+    "selectedAt": "2026-11-29T02:20:45.302Z",
+    "source": "我的书架"
   },
   "nextBook": {
     "title": "犹太人四千年（全两册）",
@@ -26,14 +26,14 @@
   "nextLeaderboard": "微信读书用户近期热读的出版书",
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
-    "runDays": 154,
-    "totalMinutes": 86436,
-    "totalHours": 1440.6,
-    "finishedCount": 27,
-    "finishedUniqueCount": 14,
+    "runDays": 155,
+    "totalMinutes": 86794,
+    "totalHours": 1446.6,
+    "finishedCount": 29,
+    "finishedUniqueCount": 15,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 561,
+    "avgMinutes": 560,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -652,6 +652,10 @@
     {
       "date": "2026-11-28",
       "minutes": 569
+    },
+    {
+      "date": "2026-11-29",
+      "minutes": 358
     }
   ],
   "finishedBooks": [
@@ -789,6 +793,16 @@
       "title": "妈妈的银行账户",
       "author": null,
       "finishedAt": "2026-11-25T00:18:14.106Z"
+    },
+    {
+      "title": "彼得林奇点评版《股票作手回忆录》",
+      "author": null,
+      "finishedAt": "2026-11-29T02:20:17.289Z"
+    },
+    {
+      "title": "彼得林奇点评版《股票作手回忆录》",
+      "author": null,
+      "finishedAt": "2026-11-29T02:20:40.488Z"
     }
   ],
   "excludedBooks": [
