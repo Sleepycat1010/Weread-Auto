@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T04:00:03.032Z",
+  "updatedAt": "2026-11-29T16:00:01.905Z",
   "currentBook": {
     "title": "经典国学合集（套装共18册）",
-    "bookId": "6403245071a0f6cd640b8fc",
-    "selectedAt": "2026-11-29T02:20:45.302Z",
-    "source": "我的书架"
+    "bookId": "27326157",
+    "selectedAt": "2026-11-29T07:35:43.626Z",
+    "source": "shelf-auto-select"
   },
   "nextBook": {
     "title": "犹太人四千年（全两册）",
@@ -27,13 +27,13 @@
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
     "runDays": 155,
-    "totalMinutes": 86794,
-    "totalHours": 1446.6,
+    "totalMinutes": 87005,
+    "totalHours": 1450.1,
     "finishedCount": 29,
     "finishedUniqueCount": 15,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 560,
+    "avgMinutes": 561,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -655,7 +655,7 @@
     },
     {
       "date": "2026-11-29",
-      "minutes": 358
+      "minutes": 569
     }
   ],
   "finishedBooks": [
