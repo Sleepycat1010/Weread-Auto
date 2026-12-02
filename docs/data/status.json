@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T04:00:02.638Z",
+  "updatedAt": "2026-12-02T16:00:02.539Z",
   "currentBook": {
     "title": "经典国学合集（套装共18册）",
     "bookId": "27326157",
@@ -27,13 +27,13 @@
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
     "runDays": 158,
-    "totalMinutes": 88502,
-    "totalHours": 1475,
+    "totalMinutes": 88713,
+    "totalHours": 1478.6,
     "finishedCount": 29,
     "finishedUniqueCount": 15,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 560,
+    "avgMinutes": 561,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -667,7 +667,7 @@
     },
     {
       "date": "2026-12-02",
-      "minutes": 358
+      "minutes": 569
     }
   ],
   "finishedBooks": [
