@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T04:00:02.741Z",
+  "updatedAt": "2026-12-09T16:00:02.437Z",
   "currentBook": {
-    "title": "经典国学合集（套装共18册）",
-    "bookId": "27326157",
-    "selectedAt": "2026-11-29T07:35:43.626Z",
+    "title": "北派盗墓笔记",
+    "bookId": "41100833",
+    "selectedAt": "2026-12-09T07:36:13.338Z",
     "source": "shelf-auto-select"
   },
   "nextBook": {
@@ -27,13 +27,13 @@
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
     "runDays": 165,
-    "totalMinutes": 92485,
-    "totalHours": 1541.4,
-    "finishedCount": 29,
-    "finishedUniqueCount": 15,
+    "totalMinutes": 92696,
+    "totalHours": 1544.9,
+    "finishedCount": 30,
+    "finishedUniqueCount": 16,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 561,
+    "avgMinutes": 562,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -695,7 +695,7 @@
     },
     {
       "date": "2026-12-09",
-      "minutes": 358
+      "minutes": 569
     }
   ],
   "finishedBooks": [
@@ -843,6 +843,11 @@
       "title": "彼得林奇点评版《股票作手回忆录》",
       "author": null,
       "finishedAt": "2026-11-29T02:20:40.488Z"
+    },
+    {
+      "title": "经典国学合集（套装共18册）",
+      "author": null,
+      "finishedAt": "2026-12-09T07:36:11.675Z"
     }
   ],
   "excludedBooks": [
