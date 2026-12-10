@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:00:02.261Z",
+  "updatedAt": "2026-12-10T16:00:02.523Z",
   "currentBook": {
     "title": "北派盗墓笔记",
     "bookId": "41100833",
@@ -27,13 +27,13 @@
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
     "runDays": 166,
-    "totalMinutes": 93054,
-    "totalHours": 1550.9,
+    "totalMinutes": 93265,
+    "totalHours": 1554.4,
     "finishedCount": 30,
     "finishedUniqueCount": 16,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 561,
+    "avgMinutes": 562,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -699,7 +699,7 @@
     },
     {
       "date": "2026-12-10",
-      "minutes": 358
+      "minutes": 569
     }
   ],
   "finishedBooks": [
