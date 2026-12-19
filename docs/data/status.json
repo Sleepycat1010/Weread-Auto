@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T04:00:03.126Z",
+  "updatedAt": "2026-12-19T16:00:02.674Z",
   "currentBook": {
-    "title": "北派盗墓笔记",
-    "bookId": "41100833",
-    "selectedAt": "2026-12-09T07:36:13.338Z",
+    "title": "龙族（1-4合集｜同名动画原著）",
+    "bookId": "933334",
+    "selectedAt": "2026-12-19T07:36:15.185Z",
     "source": "shelf-auto-select"
   },
   "nextBook": {
@@ -27,13 +27,13 @@
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
     "runDays": 175,
-    "totalMinutes": 98176,
-    "totalHours": 1636.3,
-    "finishedCount": 30,
-    "finishedUniqueCount": 16,
+    "totalMinutes": 98387,
+    "totalHours": 1639.8,
+    "finishedCount": 31,
+    "finishedUniqueCount": 17,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 561,
+    "avgMinutes": 562,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -735,7 +735,7 @@
     },
     {
       "date": "2026-12-19",
-      "minutes": 358
+      "minutes": 569
     }
   ],
   "finishedBooks": [
@@ -888,6 +888,11 @@
       "title": "经典国学合集（套装共18册）",
       "author": null,
       "finishedAt": "2026-12-09T07:36:11.675Z"
+    },
+    {
+      "title": "北派盗墓笔记",
+      "author": null,
+      "finishedAt": "2026-12-19T07:36:13.596Z"
     }
   ],
   "excludedBooks": [
