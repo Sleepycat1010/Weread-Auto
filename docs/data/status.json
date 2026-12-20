@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:00:02.674Z",
+  "updatedAt": "2026-12-20T04:00:03.078Z",
   "currentBook": {
     "title": "龙族（1-4合集｜同名动画原著）",
     "bookId": "933334",
@@ -26,14 +26,14 @@
   "nextLeaderboard": "微信读书用户近期热读的出版书",
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
-    "runDays": 175,
-    "totalMinutes": 98387,
-    "totalHours": 1639.8,
+    "runDays": 176,
+    "totalMinutes": 98745,
+    "totalHours": 1645.8,
     "finishedCount": 31,
     "finishedUniqueCount": 17,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 562,
+    "avgMinutes": 561,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -736,6 +736,10 @@
     {
       "date": "2026-12-19",
       "minutes": 569
+    },
+    {
+      "date": "2026-12-20",
+      "minutes": 358
     }
   ],
   "finishedBooks": [
