@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T04:00:02.605Z",
+  "updatedAt": "2026-12-29T16:00:02.128Z",
   "currentBook": {
-    "title": "龙族（1-4合集｜同名动画原著）",
-    "bookId": "933334",
-    "selectedAt": "2026-12-19T07:36:15.185Z",
+    "title": "大秦帝国（套装版）",
+    "bookId": "675678",
+    "selectedAt": "2026-12-29T07:37:05.018Z",
     "source": "shelf-auto-select"
   },
   "nextBook": {
@@ -27,13 +27,13 @@
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
     "runDays": 185,
-    "totalMinutes": 103671,
-    "totalHours": 1727.9,
-    "finishedCount": 31,
-    "finishedUniqueCount": 17,
+    "totalMinutes": 103913,
+    "totalHours": 1731.9,
+    "finishedCount": 32,
+    "finishedUniqueCount": 18,
     "currentRunCount": 3,
     "dailyTargetMinutes": 570,
-    "avgMinutes": 560,
+    "avgMinutes": 562,
     "lastRunAt": "2026-09-09T21:47:07.214889+08:00"
   },
   "dailyMinutes": [
@@ -775,7 +775,7 @@
     },
     {
       "date": "2026-12-29",
-      "minutes": 358
+      "minutes": 600
     }
   ],
   "finishedBooks": [
@@ -933,6 +933,11 @@
       "title": "北派盗墓笔记",
       "author": null,
       "finishedAt": "2026-12-19T07:36:13.596Z"
+    },
+    {
+      "title": "龙族（1-4合集｜同名动画原著）",
+      "author": null,
+      "finishedAt": "2026-12-29T07:36:58.244Z"
     }
   ],
   "excludedBooks": [
