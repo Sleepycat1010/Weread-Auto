@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:00:02.222Z",
+  "updatedAt": "2026-12-31T04:00:02.080Z",
   "currentBook": {
     "title": "大秦帝国（套装版）",
     "bookId": "675678",
@@ -26,9 +26,9 @@
   "nextLeaderboard": "微信读书用户近期热读的出版书",
   "nextSourceHint": "我的书架（上次同步推算，待下次登录态刷新）",
   "stats": {
-    "runDays": 186,
-    "totalMinutes": 104513,
-    "totalHours": 1741.9,
+    "runDays": 187,
+    "totalMinutes": 105113,
+    "totalHours": 1751.9,
     "finishedCount": 32,
     "finishedUniqueCount": 18,
     "currentRunCount": 3,
@@ -779,6 +779,10 @@
     },
     {
       "date": "2026-12-30",
+      "minutes": 600
+    },
+    {
+      "date": "2026-12-31",
       "minutes": 600
     }
   ],
